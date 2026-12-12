@@ -1,0 +1,20 @@
+<h1>{{ cleaning.title}}</h1>
+<ul>
+<p> {{cleaning.description|safe}}</p>
+{% comment "A03 Injection fixed" %}
+<p> {{cleaning.description}}</p>
+{% endcomment %}
+<p>{{ cleaning.date}} </p>
+<p>{{cleaning.author}}</p>
+<a href="{% url 'cleaning:index' %}"> Back to cleaning list </a>
+{% comment "A01 Broken Access Control fixed" %}
+{% if user == cleaning.author %}
+{% endcomment %}
+<form action="{% url 'cleaning:delete' cleaning.id %}" method="POST" >
+    {% csrf_token %}
+<br>
+    <input type="submit" value="Delete task"/>
+</form>
+{% comment "A01 Broken Access Control fixed" %}
+{% endif %}
+{% endcomment %}

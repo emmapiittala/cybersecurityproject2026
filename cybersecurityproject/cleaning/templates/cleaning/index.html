@@ -1,0 +1,14 @@
+<h1>Welcome to the cleaning planner, {{user.username}} !</h1>
+<a href="{% url 'cleaning:add'%}">Add a new cleaning</a>
+{% if latest_cleaning_list %}
+    <ul>
+    {% for cleaning in latest_cleaning_list %}
+<li><a href="{% url 'cleaning:detail' cleaning.id %}">{{ cleaning.title }} </a>  - {{ cleaning.author }}</li>
+   {% endfor %} </ul>
+{% else %}
+    <p>No cleanings done yet.</p>
+{% endif %}
+<form action='/accounts/logout/' method="POST">
+    {% csrf_token %}
+    <input type="submit" value="Logout"/>
+</form>
