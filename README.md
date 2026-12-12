@@ -1,4 +1,6 @@
 # cybersecurityproject2026
+* [Screenshots](cybersecurityproject/screenshots)
+
 
 <h1>Mitä sovelluksessa voi tehdä?</h1>
 Matti ja Maija tappelevat aina kumpi on siivonnut mitäkin. Tällä ohjelmalla Matti ja Maija voivat pitää kirjaa siitä kumpi on siivonnut mitäkin. 
