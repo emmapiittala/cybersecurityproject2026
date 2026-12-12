@@ -52,7 +52,7 @@ Kirjaudu sisään äskön luomillasi tunnuksilla. Pääset luomaan uusia käytt�
 
 - Pääset kirjautumaan sisään eri käyttäjillä
 ```bash
-http://127.0.0.1:8000/cleaning 
+http://127.0.0.1:8000/accounts/login/
 ```
 
 
