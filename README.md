@@ -32,10 +32,11 @@ https://cybersecuritybase.mooc.fi/installation-guide
 python3 manage.py migrate
 ```
 
-- Voit luoda ylläpitäjätunnukset:
+- Luo ylläpitäjätunnukset:
 ```bash
 python3 manage.py createsuperuser
 ```
+Lisää käyttäjänimi, sähköpostin voit jättää tyhjäksi, keksi salasana ja syötä salasana uudestaan.
 
 - Kirjoita komentoriville: python3 manage.py runserver <br>
 Komentoriville pitäisi nyt ilmestyä linkki  http://127.0.0.1:8000/. **Älä käytä tätä, vaan käytä alla olevia listattuja linkkejä!** 
