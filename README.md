@@ -48,7 +48,7 @@ python3 manage.py runserver
 ```bash
 http://127.0.0.1:8000/admin
 ```
-pääset luomaan uusia käyttäjiä, suosittelen luomaan ainakin kaksi käyttäjää.
+Kirjaudu sisään äskön luomillasi tunnuksilla. Pääset luomaan uusia käyttäjiä 'add users'-kohdassa, suosittelen luomaan ainakin kaksi käyttäjää.
 
 - Pääset kirjautumaan sisään eri käyttäjillä
 ```bash
