@@ -22,7 +22,7 @@ git clone https://github.com/emmapiittala/cybersecurityproject2026.git
 cd cybersecurityproject2026/cybersecurityproject
 ```
 
-- Varmista että sinulla on tarvittavat python- ja Django-versiot kurssin ohjeiden mukaan. Itsekäytin Python 3.15.2 ja Django 6.1.3
+- Varmista että sinulla on tarvittavat python- ja Django-versiot kurssin ohjeiden mukaan. Itse käytin Python 3.15.2 ja Django 6.1.3
 ```bash
 https://cybersecuritybase.mooc.fi/installation-guide
 ```
@@ -46,13 +46,18 @@ python3 manage.py runserver
 
 - Menemällä osoitteeseen 
 ```bash
-http://127.0.0.1:8000/admin
+http://127.0.0.1:8000/admin/
 ```
 Kirjaudu sisään äskön luomillasi tunnuksilla. Pääset luomaan uusia käyttäjiä 'add users'-kohdassa, suosittelen luomaan ainakin kaksi käyttäjää.
 
 - Pääset kirjautumaan sisään eri käyttäjillä
 ```bash
 http://127.0.0.1:8000/accounts/login/
+```
+
+- Näet kaikki siivoukset ja pääset lisäämään tekemiäsi siivouksia
+```bash
+http://127.0.0.1:8000/cleaning/
 ```
 
 
