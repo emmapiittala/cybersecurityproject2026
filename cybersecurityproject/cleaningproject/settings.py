@@ -150,6 +150,7 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+##A02 Cryptographic Failures, enable in both versions.
 PASSWORD_HASHERS = [
     "cleaningproject.hashers.MyPBKDF2PasswordHasher",
     "django.contrib.auth.hashers.PBKDF2PasswordHasher",
