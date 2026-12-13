@@ -2,62 +2,60 @@
 * [Screenshots](cybersecurityproject/screenshots)
 
 
-<h1>Mitä sovelluksessa voi tehdä?</h1>
-Matti ja Maija tappelevat aina kumpi on siivonnut mitäkin. Tällä ohjelmalla Matti ja Maija voivat pitää kirjaa siitä kumpi on siivonnut mitäkin. 
+<h1>What can you do with the app?</h1>
+The app I’ve created is a cleaning assistant. Do you remember the last time you washed your windows? Or when you last cleaned the shower drain? Or do you ever argue with your family about who cleaned what last time? This app helps you keep track of who has done which household chores. 
 
+<h1>How can you use the app?</h1>
 
-<h1>Miten sovellusta voi käyttää?</h1>
-
-- Kopioi projektin linkki oikealta ylhäältä painamalla vihreätä Code-nappia > HTTPS > ota linkki talteen Clonesta tai kopioi;
+-  Copy the project Https link by clicking the green 'Code' button or copy the link below:
 ```bash
 https://github.com/emmapiittala/cybersecurityproject2026.git
 ```
 
-- Avaa komentorivi ja kloonaa projekti komennolla: git clone sekä perään linkki. 
-Näin sinulle pitäisi asentua Cleaning-projektini. 
+- Open the terminal and clone the project using git clone and the link. This should install my Cleaning project on your computer.
 ```bash 
 git clone https://github.com/emmapiittala/cybersecurityproject2026.git
 ```
 
-- Siirry oikeaan kansioon cd cybersecurityproject2026/cybersecurityproject
+- Navigate to the correct directory: cd cybersecurityproject2026/cybersecurityproject
 ```bash
 cd cybersecurityproject2026/cybersecurityproject
 ```
 
-- Varmista että sinulla on tarvittavat python- ja Django-versiot kurssin ohjeiden mukaan. Itse käytin Python 3.15.2 ja Django 6.1.3
+- Make sure you have the right python and Django versions. I used python 3.15.2 and Django 6.1.3.
 ```bash
 https://cybersecuritybase.mooc.fi/installation-guide
 ```
 
-- Luo tietokanta:
+- Create the database:
 ```bash
 python3 manage.py migrate
 ```
 
-- Luo ylläpitäjätunnukset:
+- Create superuser credentials:
 ```bash
 python3 manage.py createsuperuser
 ```
-Lisää käyttäjänimi, sähköpostin voit jättää tyhjäksi, keksi salasana ja syötä salasana uudestaan.
+Enter a username, leave the email address empty, create a password and enter the password again.
 
-- Kirjoita komentoriville: python3 manage.py runserver <br>
-Komentoriville pitäisi nyt ilmestyä linkki  http://127.0.0.1:8000/. **Älä käytä tätä, vaan käytä alla olevia listattuja linkkejä!** 
+- Write in the terminal: python3 manage.py runserver <br>
+Now you should see the link in the terminal http://127.0.0.1:8000/. **Do not use this link, use the links listed below!** 
 ```bash
 python3 manage.py runserver
 ```
 
-- Menemällä osoitteeseen 
+- Go to the address: 
 ```bash
 http://127.0.0.1:8000/admin/
 ```
-Kirjaudu sisään äskön luomillasi tunnuksilla. Pääset luomaan uusia käyttäjiä 'add users'-kohdassa, suosittelen luomaan ainakin kaksi käyttäjää.
+Log in using credentials you just created. You can create new users in the 'Add user' section.
 
-- Pääset kirjautumaan sisään eri käyttäjillä
+- You can log in here:
 ```bash
 http://127.0.0.1:8000/accounts/login/
 ```
 
-- Näet kaikki siivoukset ja pääset lisäämään tekemiäsi siivouksia
+- Here you can see all cleaning entries and add more cleaning entries:
 ```bash
 http://127.0.0.1:8000/cleaning/
 ```
